@@ -1,1 +1,0 @@
-MyData is a right that you can request for your credit information from financial companies to send to MyData Business Operators.
